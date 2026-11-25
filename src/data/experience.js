@@ -23,10 +23,10 @@ import editingArsen from '../../assets/experience/editing/arsen.webp'
 
 export const experiences = [
   {
-    position: 'Web Developer Intern',
+    position: 'Laravel Developer',
     company: 'PT. Winnicode Garuda Teknologi',
     period: 'Mar 2025 – Jul 2025',
-    arrangementId: 'Work from home',
+    arrangementId: 'Internship',
     descriptionId:
       'Mendukung kegiatan pengembangan website melalui analisis sistem, perancangan antarmuka, dan pengembangan fitur menggunakan Laravel, PHP, dan MySQL. Turut membantu dokumentasi serta perancangan antarmuka menggunakan Figma dan Canva.',
     responsibilitiesId: [
