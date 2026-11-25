@@ -65,7 +65,7 @@ export const experiences = [
   {
     position: 'Personal Assistant',
     company: 'Andrastudio',
-    period: 'Jan 2023 – sekarang',
+    period: 'Jan 2023 – Nov 2026',
     arrangementId: null,
     descriptionId:
       'Mendukung operasional klien melalui pengelolaan data yang akurat, pembuatan website sesuai kebutuhan klien, serta produksi konten video mulai dari pengambilan gambar hingga proses penyuntingan.',
