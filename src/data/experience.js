@@ -63,21 +63,20 @@ export const experiences = [
     ],
   },
   {
-    position: 'Personal Assistant',
+    position: 'Web Developer & Data Entry',
     company: 'Andrastudio',
     period: 'Jan 2023 – Nov 2026',
     arrangementId: null,
     descriptionId:
-      'Mendukung operasional klien melalui pengelolaan data yang akurat, pembuatan website sesuai kebutuhan klien, serta produksi konten video mulai dari pengambilan gambar hingga proses penyuntingan.',
+      'Mendukung operasional klien melalui pembuatan website serta penginputan data secara akurat sesuai kebutuhan klien.',
     responsibilitiesId: [
-      'Melakukan input dan pengelolaan data secara akurat dan tepat waktu sesuai kebutuhan klien.',
-      'Menjaga konsistensi dan format data sesuai standar yang ditetapkan.',
-      'Membangun antarmuka website berdasarkan kebutuhan klien.',
-      'Mendukung produksi konten video, mulai dari pengambilan gambar hingga penyuntingan pascaproduksi.',
-    ],
+      'Membangun website sesuai kebutuhan klien menggunakan HTML, CSS, Javascript, WordPress.',
+      'Merancang Tampilan Website sesuai kebutuhan klien menggunakan Figma.',
+      'Menginput dan mengelola 50 data per hari sesuai kebutuhan klien.',
+      ],
     documentation: [
       {
-        label: 'Pengelolaan data',
+        label: 'Data Entry',
         images: [
           {
             src: dataEntryVilla,
@@ -113,23 +112,6 @@ export const experiences = [
             alt: 'Dokumentasi Andrastudio — website yang dibuat untuk klien',
             width: 1600,
             height: 753,
-          },
-        ],
-      },
-      {
-        label: 'Produksi konten video',
-        images: [
-          {
-            src: editingQuiz,
-            alt: 'Dokumentasi Andrastudio — hasil penyuntingan konten video',
-            width: 720,
-            height: 1600,
-          },
-          {
-            src: editingArsen,
-            alt: 'Dokumentasi Andrastudio — hasil penyuntingan konten video',
-            width: 720,
-            height: 1600,
           },
         ],
       },
