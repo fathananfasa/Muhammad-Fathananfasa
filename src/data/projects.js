@@ -12,6 +12,14 @@
 import bekasDicintaiBerandaBuyer from '../../assets/projects/bekas-dicintai/berandabuyer.webp'
 import bekasDicintaiDashboard from '../../assets/projects/bekas-dicintai/dashboard.webp'
 import bekasDicintaiProduk from '../../assets/projects/bekas-dicintai/produk.webp'
+import cuanlogMain from '../../assets/projects/pencatatan-keuangan/cuanlog.webp'
+import cuanlog2 from '../../assets/projects/pencatatan-keuangan/cuanlog2.webp'
+import cuanlog3 from '../../assets/projects/pencatatan-keuangan/cuanlog3.webp'
+import gaskabar1 from '../../assets/projects/gaskabar/porbet.webp'
+import gaskabar2 from '../../assets/projects/gaskabar/porbet2.webp'
+import kostopia1 from '../../assets/projects/kostopia/Kostopia.webp'
+import kostopia2 from '../../assets/projects/kostopia/kostopia2.webp'
+import kostopia3 from '../../assets/projects/kostopia/kostopia3.webp'
 import pergudanganDaftar from '../../assets/projects/pergudangan/daftar.webp'
 import pergudanganDashboard from '../../assets/projects/pergudangan/dashboard.webp'
 import pergudanganLaporan from '../../assets/projects/pergudangan/laporan.webp'
@@ -120,6 +128,148 @@ export const projects = [
         alt: 'Tampilan Proyek Kuliah Product Inventory — laporan transaksi',
         width: 1600,
         height: 832,
+      },
+    ],
+  },
+  {
+    slug: 'cuanlog',
+    name: 'cuanlog',
+    type: 'Aplikasi Berbasis Web',
+    context: 'Proyek Pribadi',
+    featured: false,
+    descriptionId:
+      'Aplikasi keuangan pribadi berbasis website untuk mencatat dan memantau pemasukan dan pengeluaran, dengan fitur input suara untuk mencatat transaksi dengan cepat.',
+    featuresId: [
+      'Halaman ringkasan bulanan ("Bulan ini")',
+      'Halaman daftar transaksi ("Transaksi")',
+      'Halaman laporan ("Laporan")',
+      'Halaman manajemen kategori ("Kategori")',
+      'Input suara untuk mencatat transaksi ("Catat seketika")',
+      'Grafik pengeluaran',
+      'Login dengan Google OAuth',
+    ],
+    techStack: [
+      'PHP',
+      'Laravel',
+      'PostgreSQL',
+      'Tailwind CSS',
+      'JavaScript',
+      'Web Speech API',
+    ],
+    contributionId: [
+      'Analisis kebutuhan dan desain sistem',
+      'Desain dan implementasi database',
+      'Pengembangan backend dan frontend',
+      'Implementasi dan integrasi algoritma pencarian',
+      'Testing dan deployment',
+      'Dokumentasi dan evaluasi',
+    ],
+    screenshots: [
+      {
+        src: cuanlogMain,
+        alt: 'Tampilan Proyek Pribadi cuanlog — ringkasan keuangan bulanan',
+        width: 1763,
+        height: 1626,
+      },
+      {
+        src: cuanlog2,
+        alt: 'Tampilan Proyek Pribadi cuanlog — daftar transaksi',
+        width: 1763,
+        height: 1152,
+      },
+      {
+        src: cuanlog3,
+        alt: 'Tampilan Proyek Pribadi cuanlog — grafik dan laporan pengeluaran',
+        width: 1763,
+        height: 1006,
+      },
+    ],
+  },
+  {
+    slug: 'gaskabar',
+    name: 'Gaskabar',
+    type: 'Portal Berita Web',
+    context: 'Proyek Kuliah',
+    featured: false,
+    descriptionId:
+      'Portal berita berbasis website dengan dua peran pengguna, yaitu admin dan pembaca. Admin mengelola seluruh artikel berita, sedangkan pembaca dapat membaca berita dan memberikan komentar pada artikel.',
+    featuresId: [
+      'Manajemen artikel untuk admin: tambah, edit, dan hapus artikel',
+      'Membaca berita publik tanpa login',
+      'Pembaca dapat menyukai dan berkomentar pada artikel',
+      'Autentikasi admin',
+    ],
+    techStack: ['PHP', 'Laravel', 'PostgreSQL', 'Tailwind CSS', 'JavaScript'],
+    contributionId: [
+      'Analisis kebutuhan dan desain sistem',
+      'Desain dan implementasi database',
+      'Pengembangan backend dan frontend',
+      'Implementasi dan integrasi algoritma pencarian',
+      'Testing dan deployment',
+      'Dokumentasi dan evaluasi',
+    ],
+    screenshots: [
+      {
+        src: gaskabar1,
+        alt: 'Tampilan Proyek Kuliah Gaskabar — halaman utama portal berita',
+        width: 1763,
+        height: 3937,
+      },
+      {
+        src: gaskabar2,
+        alt: 'Tampilan Proyek Kuliah Gaskabar — halaman detail dan manajemen artikel',
+        width: 1763,
+        height: 3067,
+      },
+    ],
+  },
+  {
+    slug: 'kostopia',
+    name: 'Kostopia',
+    type: 'Aplikasi Pencarian Properti',
+    context: 'Proyek Pribadi',
+    featured: false,
+    descriptionId:
+      'Aplikasi berbasis website untuk mencari kos dan kontrakan, sehingga pengguna lebih mudah menemukan tempat tinggal yang sesuai.',
+    featuresId: [
+      'Pencarian kos dan kontrakan',
+      'Melakukan penyewaan langsung di website',
+      'Filter lokasi/harga, detail listing, dan manajemen listing oleh pemilik',
+    ],
+    techStack: [
+      'PHP',
+      'Laravel',
+      'Postgresql',
+      'Tailwind CSS',
+      'JavaScript',
+      'Midtrans Sandbox',
+    ],
+    contributionId: [
+      'Analisis kebutuhan dan desain sistem',
+      'Desain dan implementasi database',
+      'Pengembangan backend dan frontend',
+      'Implementasi dan integrasi algoritma pencarian',
+      'Testing dan deployment',
+      'Dokumentasi dan evaluasi',
+    ],
+    screenshots: [
+      {
+        src: kostopia1,
+        alt: 'Tampilan Proyek Pribadi Kostopia — halaman pencarian kos dan kontrakan',
+        width: 1763,
+        height: 1507,
+      },
+      {
+        src: kostopia2,
+        alt: 'Tampilan Proyek Pribadi Kostopia — detail listing dan penyewaan',
+        width: 1763,
+        height: 2525,
+      },
+      {
+        src: kostopia3,
+        alt: 'Tampilan Proyek Pribadi Kostopia — manajemen listing pemilik',
+        width: 1763,
+        height: 955,
       },
     ],
   },

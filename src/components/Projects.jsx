@@ -18,7 +18,7 @@ function Projects() {
           Klik kartu untuk melihat detail lengkap proyek dan screenshot-nya.
         </p>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
+        <div className="mt-10 flex flex-col gap-4">
           {projects.map((project) => (
             <ProjectCard
               key={project.slug}
