@@ -18,8 +18,6 @@ import dataEntryRenang from '../../assets/experience/data-entry/renang.webp'
 import dataEntryMobil from '../../assets/experience/data-entry/mobil.webp'
 import wordpressPool from '../../assets/experience/wordpress/pool.webp'
 import wordpressLinea from '../../assets/experience/wordpress/linea.webp'
-import editingQuiz from '../../assets/experience/editing/quiz.webp'
-import editingArsen from '../../assets/experience/editing/arsen.webp'
 
 export const experiences = [
   {
